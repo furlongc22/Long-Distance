@@ -1,9 +1,3 @@
-# Summary for 2026-08-02
+# Sunday 08-02-2026
 
-Write a short (1–3 sentence) summary of this memory. Include a highlight or two and any small context you want shown in the release page.
-
-- Highlight 1:
-- Highlight 2:
-
-Optional notes:
-
+WE ARE OFFICALLY DATING!!!!!

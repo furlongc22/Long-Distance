@@ -1,9 +1,3 @@
-# Summary for 2026-08-07
+# Friday 08-07-2026
 
-Write a short (1–3 sentence) summary of this memory. Include a highlight or two and any small context you want shown in the release page.
-
-- Highlight 1:
-- Highlight 2:
-
-Optional notes:
-
+Big family dinner night!! This was such an exciting day as we prepared to leave for our very first trip together. I remember packing up my bags and being a bit nervous to meet your entire dads side of the family, but they were awesome. Meeting the Spanish brothers was so fun, even though they don't love Barcelona anymore. It was a really amazing experience and it was really fun to meet everyone. Post dinner we had the several hour car ride to West Virgina which was absolutely amazing! I loved hearing your aux and listening to our road trip playlist. While I might have taken us to the wrong hotel we eventually found our way and I really apperciated the m&m's right when the clock hit midnight. This was an amazing start to our very first trip! I love you so much

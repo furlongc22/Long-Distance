@@ -1,0 +1,3 @@
+# Friday, 12-18-2026
+
+The day we have been waiting for!! After 4 months of distance, the best feeling was giving you a big hug at the airport. I was so beyond excited for this day and it was even better than I imagined. The distance and time apart was worth every second of that hug. It was really special to see how excited you were to share some of the last few memories with your parents knowing you had such an amazing semester. I felt like we were able to grow even closer together through the distance and it really feels like we can take on any challeng

@@ -1,9 +1,3 @@
-# Summary for 2026-08-06
+# Thursday 08-06-2026
 
-Write a short (1–3 sentence) summary of this memory. Include a highlight or two and any small context you want shown in the release page.
-
-- Highlight 1:
-- Highlight 2:
-
-Optional notes:
-
+I'm not sure if I ever told you, but I ended up having ice cream 3 seperate times this day... I had a bowl of ice cream with my lunch and then they had ice cream trucks at rock climbing. Then I got the message from you, that you were with your highschool friends and having ice cream at Mitchell's. So when you texted that they all wanted to meet me, my arm was twisted just enough to eat more ice cream. It was amazing meeting your highschool friends and of course the ice cream. We then got to hangout the rest of the night as we were about to leave for West Virgina the next day! I love seeing you and hearing all the old stories and memories you had from high school!
